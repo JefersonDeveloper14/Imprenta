@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imprenta Tu Marca | Impresión digital y offset en Lima</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><div class="wrap nav">
+ <a class="logo" href="#"><span class="dots"><i></i><i></i><i></i></span>Tu Marca</a>
+ <nav class="menu" id="menu"><a href="#servicios">Servicios</a><a href="#galeria">Trabajos</a><a href="#video">Video</a><a href="#cotiza">Cotizador</a><a href="#faq">Preguntas</a><a class="mcta" data-wa="Hola, quiero información" href="#">💬 Escríbenos por WhatsApp</a></nav>
+ <div class="ha"><a class="btn b-m hcta" href="#cotiza">Cotizar ahora</a><button class="ib" id="th" aria-label="Cambiar tema">🌓</button><button class="ib burger" id="bg" aria-label="Menú"><i></i><i></i><i></i></button></div>
+</div></header>
+
+<div class="hero"><div class="blob a"></div><div class="blob b"></div><div class="wrap hg">
+ <div>
+  <span class="tag">🖨️ Impresión digital y offset · Lima</span>
+  <h1>Imprimimos tus <span class="rot" id="rot">tarjetas</span> con calidad que se nota</h1>
+  <p>Del diseño a la entrega en tiempo récord. Cotiza en línea en menos de un minuto y recibe tu pedido listo.</p>
+  <a class="btn b-m" href="#cotiza">Cotizar ahora →</a> <a class="btn b-o" data-wa="Hola, quiero información" href="#" style="margin-left:6px">WhatsApp</a>
+  <div class="stats"><div><b data-n="12">0</b><span>Años de experiencia</span></div><div><b data-n="3500">0</b><span>Clientes felices</span></div><div><b data-n="24">0</b><span>Horas entrega express</span></div></div>
+ </div>
+ <div class="mock"><div class="fb f1">✅ Entrega en 24 h</div><div class="pc" id="pc"><h3>Tu Marca</h3><small>Juan Pérez · Gerente<br>+51 999 999 999</small></div><div class="fb f2">⭐ 4.9 · +3,500 clientes</div></div>
+</div></div>
+
+
+<section id="servicios"><div class="wrap">
+ <div class="rv"><span class="eyebrow">Servicios</span><h2>Todo lo que tu negocio necesita</h2><p class="sub">Elige una categoría y descubre lo que podemos imprimir para ti.</p></div>
+ <div class="tabs rv" id="tabs"></div><div class="grid" id="sv"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="rv"><span class="eyebrow">Por qué elegirnos</span><h2>Calidad que tus clientes notan</h2><p class="sub">Cuidamos cada detalle, del archivo al empaque.</p></div>
+ <div class="ft">
+  <div class="fc rv"><b>01</b><h3>Acabados premium</h3><p>Papeles seleccionados, laminados y colores fieles a tu marca.</p></div>
+  <div class="fc rv"><b>02</b><h3>Entrega rápida</h3><p>Pedidos listos en 2 a 3 días, o en 24 horas con express.</p></div>
+  <div class="fc rv"><b>03</b><h3>Diseño incluido</h3><p>Si no tienes arte, lo creamos contigo sin costo extra en pedidos grandes.</p></div>
+  <div class="fc rv"><b>04</b><h3>Precios justos</h3><p>Cotiza en línea y paga solo lo que necesitas, sin sorpresas.</p></div>
+ </div>
+</div></section>
+
+<section id="galeria" style="padding-top:0"><div class="wrap">
+ <div class="rv"><span class="eyebrow">Portafolio</span><h2>Trabajos recientes</h2><p class="sub">Filtra por tipo y toca una imagen para verla en grande.</p></div>
+ <div class="chips" id="chips"></div><div class="gal" id="gal"></div>
+</div></section>
+
+<section id="video" class="vid"><div class="wrap">
+ <div class="rv" style="text-align:center"><span class="eyebrow">Mira cómo trabajamos</span><h2>Así nace tu impresión</h2><p class="sub" style="margin:0 auto 30px;color:#b4b8c2">Tecnología de punta y acabados cuidados.</p></div>
+ <div class="vb rv"><video id="vd" controls playsinline preload="none" poster="img/poster.jpg"><source src="video/imprenta.mp4" type="video/mp4"></video>
+ <button class="play" id="pl"><i>▶</i>Ver video</button></div>
+</div></section>
+
+<section id="cotiza"><div class="wrap">
+ <div class="rv"><span class="eyebrow">Cotizador</span><h2>Arma tu pedido en 3 pasos</h2><p class="sub">Ves el precio referencial al instante y envías todo por WhatsApp.</p></div>
+ <div class="qg">
+  <div class="qf rv">
+   <div class="prog" id="pg"><i class="on"></i><i></i><i></i></div>
+   <div class="step on" data-s="0"><h3>1. ¿Qué necesitas imprimir?</h3><div class="pk" id="pk"></div><div class="err" id="e0"></div></div>
+   <div class="step" data-s="1"><h3>2. Personaliza tu pedido</h3>
+    <label>Cantidad: <span class="qv" id="qv">100</span></label><input type="range" id="qty">
+    <label>Acabado</label><div class="chips" id="fin"></div>
+    <label>Entrega</label><div class="chips" id="rush"></div>
+    <label>Diseño</label><div class="chips" id="des"></div></div>
+   <div class="step" data-s="2"><h3>3. ¿A dónde te escribimos?</h3>
+    <label for="nm">Tu nombre</label><input type="text" id="nm" placeholder="Ej. María López"><div class="err" id="e1"></div>
+    <label for="tl">Celular</label><input type="tel" id="tl" inputmode="numeric" maxlength="9" placeholder="9 dígitos"><div class="err" id="e2"></div>
+    <label for="nt">Notas (opcional)</label><textarea id="nt" rows="3" placeholder="Medidas, colores, fecha que lo necesitas..."></textarea></div>
+   <div class="step" data-s="3"><div class="ok"><b>🎉</b><h3>¡Listo!</h3><p style="color:var(--muted)">Se abrió WhatsApp con tu pedido. Si no se abrió, usa el botón.</p><a class="btn b-wa" id="again" href="#" target="_blank" rel="noopener">Abrir WhatsApp</a></div></div>
+   <div class="nv" id="nv"><button class="btn b-o" id="bk" style="visibility:hidden">← Atrás</button><button class="btn b-m" id="nx">Siguiente →</button></div>
+  </div>
+  <aside class="sum rv"><h3>Resumen de tu pedido</h3><ul id="su"></ul><small style="margin-top:18px">Te enviaremos la cotización final por WhatsApp.</small></aside>
+ </div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap" style="max-width:980px">
+ <div class="rv"><span class="eyebrow">FAQ</span><h2>Preguntas frecuentes</h2></div>
+ <details class="rv"><summary>¿Cuánto demora mi pedido?</summary><p>Entre 2 y 3 días hábiles. Con entrega express lo tienes en 24 horas.</p></details>
+ <details class="rv"><summary>¿Hacen diseño gráfico?</summary><p>Sí. Si no tienes diseño, nuestro equipo lo crea con tu logo y colores.</p></details>
+ <details class="rv"><summary>¿Hacen envíos a provincia?</summary><p>Enviamos a todo el Perú con agencias de transporte y delivery en Lima.</p></details>
+ <details class="rv"><summary>¿Qué formas de pago aceptan?</summary><p>Yape, Plin, transferencia y efectivo. Se pide 50% de adelanto.</p></details>
+</div></section>
+
+<section style="padding:0 0 90px"><div class="wrap"><div class="cta rv"><h2>¿Listo para imprimir tu próximo proyecto?</h2><p>Escríbenos y te respondemos en minutos.</p><a class="btn" data-wa="Hola, quiero cotizar un proyecto" href="#">Hablar por WhatsApp</a></div></div></section>
+
+<footer><div class="wrap"><div class="fg">
+ <div><div class="logo" style="color:#fff;margin-bottom:12px"><span class="dots"><i></i><i></i><i></i></span>Tu Marca</div><p>Impresión digital y offset con calidad profesional para negocios y emprendedores.</p></div>
+ <div><h4>Contacto</h4><p>📍 Lima, Perú</p><p>📞 +51 999 999 999</p><p>✉️ ventas@tumarca.pe</p></div>
+ <div><h4>Horario</h4><p>Lun a Vie: 9:00 a 19:00</p><p>Sábados: 9:00 a 14:00</p><p>Domingos: cerrado</p></div>
+</div><div class="cp">© <span id="yr"></span> Imprenta Tu Marca. Todos los derechos reservados.</div></div></footer>
+<a class="fw" data-wa="Hola, quiero información sobre sus servicios" href="#">💬 <span>Escríbenos</span></a>
+<div class="lb" id="lb"><button aria-label="Cerrar">×</button><img id="li" alt=""></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

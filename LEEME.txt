@@ -1,0 +1,13 @@
+IMPRENTA TU MARCA - Estructura del proyecto
+  index.html        -> estructura y textos de la pagina
+  css/styles.css    -> todos los estilos y colores (variables al inicio, en :root)
+  js/script.js      -> interactividad, cotizador y WhatsApp
+  img/              -> tus imagenes
+  video/            -> tu video
+
+Para personalizar:
+  1) Numero de WhatsApp: js/script.js, variable WA (codigo de pais + numero, sin + ni espacios).
+  2) Precios y opciones del cotizador: js/script.js, objeto P y listas FIN, RU, DE.
+  3) Textos, telefono, correo y horario: index.html.
+  4) Colores: css/styles.css, bloque :root del inicio.
+Abre index.html con doble clic para ver la web.
